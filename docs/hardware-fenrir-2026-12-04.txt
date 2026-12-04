@@ -1,0 +1,4 @@
+hardware (measured before the engine starts)
+  CPU   AMD Ryzen 7 7800X3D, 8 cores
+  RAM   read 38.3 GB/s
+  GPU   RTX 3090  PCIe 4.0 x16  host-to-device 19.1 GB/s
